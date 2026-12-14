@@ -1,0 +1,10 @@
+<svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="16" height="16" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g id="Icon &#194;&#183; Decks" clip-path="url(#clip0_0_7)">
+<path id="Vector" d="M0 3C0 1.35547 1.35547 0 3 0H8C9.64453 0 11 1.35547 11 3C11 3.55078 10.5508 4 10 4C9.44922 4 9 3.55078 9 3C9 2.42969 8.57031 2 8 2H3C2.42969 2 2 2.42969 2 3V8C2 8.57031 2.42969 9 3 9C3.55078 9 4 9.44922 4 10C4 10.5508 3.55078 11 3 11C1.35547 11 0 9.64453 0 8V3ZM5 8C5 6.35547 6.35547 5 8 5H13C14.6445 5 16 6.35547 16 8V13C16 14.6445 14.6445 16 13 16H8C6.35547 16 5 14.6445 5 13V8ZM7 8V13C7 13.5703 7.42969 14 8 14H13C13.5703 14 14 13.5703 14 13V8C14 7.42969 13.5703 7 13 7H8C7.42969 7 7 7.42969 7 8Z" fill="#2E3436"/>
+</g>
+<defs>
+<clipPath id="clip0_0_7">
+<rect width="16" height="16" fill="white"/>
+</clipPath>
+</defs>
+</svg>

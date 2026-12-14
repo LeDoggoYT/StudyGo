@@ -1,0 +1,39 @@
+import Foundation
+import SwiftData
+
+struct VocabularyCard: Codable, Hashable, Identifiable {
+    var id = UUID()
+    var question: String
+    var answer: String
+}
+
+@Model
+final class StudyDeck {
+    var title: String
+    var cards: [VocabularyCard]
+    var created: Date = Date()
+    var lastStudied: Date?
+    var position: Int = 0
+
+    init(title: String, cards: [VocabularyCard]) {
+        self.title = title
+        self.cards = cards
+    }
+}
+
+@Model
+final class StudyDay {
+    var date: Date
+    init(_ date: Date) { self.date = date }
+}
+
+@main struct Fixture {
+ @MainActor static func main() throws {
+  let url = URL(fileURLWithPath: CommandLine.arguments[1])
+  let config = ModelConfiguration(url: url)
+  let container = try ModelContainer(for: StudyDeck.self, StudyDay.self, configurations: config)
+  container.mainContext.insert(StudyDeck(title: "Preserved legacy", cards: [VocabularyCard(question: "old", answer: "data")]))
+  container.mainContext.insert(StudyDay(.now))
+  try container.mainContext.save()
+ }
+}
